@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "custom") (type "KiCad") (uri "${KIPRJMOD}/custom_symbols/custom.kicad_sym") (options "") (descr ""))
+	(lib (name "TFP09-2-12B") (type "KiCad") (uri "${KIPRJMOD}/custom_symbols/TFP09-2-12B.kicad_sym") (options "") (descr ""))
+)

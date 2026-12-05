@@ -689,387 +689,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Micro_SD_Card_Det1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -16.51 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Micro_SD_Card_Det1"
-				(at 16.51 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" ""
-				(at 52.07 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2110151630_XKB-Connectivity-XKTF-015-N_C381082.pdf"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Micro SD Card Socket with one card detection pin"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector SD microsd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "microSD*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_Det1_0_1"
-				(polyline
-					(pts
-						(xy -8.89 -8.89) (xy -8.89 11.43) (xy -1.27 11.43) (xy 2.54 15.24) (xy 3.81 15.24) (xy 3.81 13.97)
-						(xy 6.35 13.97) (xy 7.62 15.24) (xy 20.32 15.24) (xy 20.32 -8.89) (xy -8.89 -8.89)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -7.62 10.795)
-					(end -5.08 9.525)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 8.255)
-					(end -5.08 6.985)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 5.715)
-					(end -5.08 4.445)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 3.175)
-					(end -5.08 1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 0.635)
-					(end -5.08 -0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -1.905)
-					(end -5.08 -3.175)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -4.445)
-					(end -5.08 -5.715)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -6.985)
-					(end -5.08 -8.255)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 15.24) (xy 16.51 16.51) (xy -19.05 16.51) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -8.89)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_Det1_1_1"
-				(pin bidirectional line
-					(at -22.86 10.16 0)
-					(length 3.81)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 7.62 0)
-					(length 3.81)
-					(name "DAT3/CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 5.08 0)
-					(length 3.81)
-					(name "CMD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 2.54 0)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 0 0)
-					(length 3.81)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 -2.54 0)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -5.08 0)
-					(length 3.81)
-					(name "DAT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -7.62 0)
-					(length 3.81)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -22.86 -12.7 0)
-					(length 3.81)
-					(name "DET"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -12.7 180)
-					(length 3.81)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:RJ45"
 			(pin_names
 				(offset 1.016)
@@ -5287,6 +4906,402 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TFP09-2-12B:TFP09-2-12B"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 41.91 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "TFP09-2-12B"
+				(at 41.91 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "TFP09212B"
+				(at 41.91 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "http://images.100y.com.tw/pdf_file/10-TFP09-2-12B.pdf"
+				(at 41.91 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Micro SD Card Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "2"
+				(at 41.91 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "100y"
+				(at 41.91 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "TFP09-2-12B"
+				(at 41.91 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 41.91 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 41.91 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 41.91 -894.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 41.91 -994.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "TFP09-2-12B_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 40.64 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "CD/DAT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 0 180)
+					(length 5.08)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 -5.08 180)
+					(length 5.08)
+					(name "CARD_DETECTION"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "CD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 -2.54 180)
+					(length 5.08)
+					(name "GROUND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 -7.62 180)
+					(length 5.08)
+					(name "MP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 -10.16 180)
+					(length 5.08)
+					(name "MP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 45.72 -12.7 180)
+					(length 5.08)
+					(name "MP3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:2N7002"
 			(pin_names
 				(offset 0)
@@ -6235,6 +6250,12 @@
 		(color 0 0 0 0)
 		(uuid "f9acaf53-ba1c-4800-9083-ed4ea158c34a")
 	)
+	(junction
+		(at 190.5 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe84c565-5b53-4be8-b005-97ad1bef32da")
+	)
 	(no_connect
 		(at 119.38 49.53)
 		(uuid "11144e3c-cae3-43fc-b398-f58807f8a3b5")
@@ -6256,12 +6277,12 @@
 		(uuid "2a1b57e6-56db-40b5-a350-0ea22a0bc673")
 	)
 	(no_connect
-		(at 135.89 45.72)
-		(uuid "5b6e897f-7e65-42ef-901e-58922c5e182b")
-	)
-	(no_connect
 		(at 248.92 67.31)
 		(uuid "63e0f4c6-dff4-45f1-abc5-c068bb200221")
+	)
+	(no_connect
+		(at 190.5 26.67)
+		(uuid "759e779f-1a77-4494-9231-354223ecf378")
 	)
 	(no_connect
 		(at 203.2 46.99)
@@ -6284,7 +6305,7 @@
 		(uuid "ad9cff81-6399-426f-a4ed-f4fd81f120c5")
 	)
 	(no_connect
-		(at 135.89 27.94)
+		(at 144.78 26.67)
 		(uuid "c1c1b545-06e2-4d9b-983b-e3c933bb498d")
 	)
 	(no_connect
@@ -6327,16 +6348,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 30.48) (xy 135.89 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "023d0c09-f87a-43b3-96fd-172d002ef35e")
-	)
-	(wire
-		(pts
 			(xy 45.72 101.6) (xy 45.72 107.95)
 		)
 		(stroke
@@ -6364,16 +6375,6 @@
 			(type default)
 		)
 		(uuid "0d90c6d2-e6f5-4922-a8fb-1843fe5b16d5")
-	)
-	(wire
-		(pts
-			(xy 135.89 40.64) (xy 135.89 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ffc47db-9fe4-4bd2-b4f1-33c0ead6b5bb")
 	)
 	(wire
 		(pts
@@ -6584,16 +6585,6 @@
 			(type default)
 		)
 		(uuid "45b0e645-acb7-40cb-94fa-33cb8ff6e681")
-	)
-	(wire
-		(pts
-			(xy 135.89 38.1) (xy 135.89 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "471af304-313a-48a2-bdb3-432f0d0cfcdc")
 	)
 	(wire
 		(pts
@@ -6817,16 +6808,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 35.56) (xy 135.89 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e2717fb-5ff0-47dc-86ba-2f0afc0175a6")
-	)
-	(wire
-		(pts
 			(xy 248.92 92.71) (xy 260.35 92.71)
 		)
 		(stroke
@@ -7017,16 +6998,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 50.8) (xy 179.07 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a40531dd-7149-459c-b7e4-5a5fe68ec021")
-	)
-	(wire
-		(pts
 			(xy 238.76 36.83) (xy 246.38 36.83)
 		)
 		(stroke
@@ -7054,6 +7025,16 @@
 			(type default)
 		)
 		(uuid "a7852216-0319-4b0f-933b-acfb5ca89728")
+	)
+	(wire
+		(pts
+			(xy 190.5 34.29) (xy 190.5 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa94645d-b285-41be-af94-e004c0700238")
 	)
 	(wire
 		(pts
@@ -7167,16 +7148,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 50.8) (xy 135.89 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c30a8f8a-8e91-4879-9e95-15d4a02f23d0")
-	)
-	(wire
-		(pts
 			(xy 111.76 107.95) (xy 116.84 107.95)
 		)
 		(stroke
@@ -7267,13 +7238,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 33.02) (xy 135.89 34.29)
+			(xy 194.31 29.21) (xy 190.5 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dbcdd8f5-d2cb-4829-a2ab-c1fe57863ec9")
+		(uuid "db0dd835-4381-4765-9b6b-8a25bcdcb391")
 	)
 	(wire
 		(pts
@@ -7294,6 +7265,16 @@
 			(type default)
 		)
 		(uuid "df6eaa07-000d-4958-b2fc-06cf7c8d2a1a")
+	)
+	(wire
+		(pts
+			(xy 190.5 36.83) (xy 194.31 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e21a9630-bb78-4a10-8669-0a8b988f8c24")
 	)
 	(wire
 		(pts
@@ -7337,6 +7318,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 36.83) (xy 190.5 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf44df7-66db-42ae-80c9-c1c1fd66fd13")
+	)
+	(wire
+		(pts
 			(xy 105.41 88.9) (xy 109.22 88.9)
 		)
 		(stroke
@@ -7364,16 +7355,6 @@
 			(type default)
 		)
 		(uuid "edb71722-f299-4e91-9d54-ee4c9a0401a0")
-	)
-	(wire
-		(pts
-			(xy 135.89 43.18) (xy 135.89 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eeb30700-2931-456a-b0af-a6f16092749f")
 	)
 	(wire
 		(pts
@@ -7615,7 +7596,7 @@
 	)
 	(global_label "SPI1 SCK"
 		(shape input)
-		(at 135.89 39.37 180)
+		(at 144.78 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7625,7 +7606,7 @@
 		)
 		(uuid "2b59a679-fde9-4db1-bb68-cb5d992e4dd4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.8939 39.37 0)
+			(at 132.7839 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8731,17 +8712,17 @@
 	)
 	(global_label "Detect"
 		(shape input)
-		(at 135.89 52.07 180)
+		(at 190.5 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ad113e4b-8bf6-4f06-b392-9e72abe18fec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.9176 52.07 0)
+			(at 199.4724 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8749,7 +8730,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -8827,7 +8808,7 @@
 	)
 	(global_label "SPI1 CSn"
 		(shape input)
-		(at 135.89 31.75 180)
+		(at 144.78 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8837,7 +8818,7 @@
 		)
 		(uuid "b514d820-dca4-42f5-b809-f40a37402fa1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.0149 31.75 0)
+			(at 132.9049 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8927,7 +8908,7 @@
 	)
 	(global_label "SPI1 TX"
 		(shape input)
-		(at 135.89 34.29 180)
+		(at 144.78 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8937,7 +8918,7 @@
 		)
 		(uuid "c8786efe-9951-4127-a08a-254392e41f8d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.4663 34.29 0)
+			(at 134.3563 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8999,7 +8980,7 @@
 	)
 	(global_label "3.3V"
 		(shape input)
-		(at 135.89 36.83 180)
+		(at 144.78 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9009,7 +8990,7 @@
 		)
 		(uuid "d0f05b4b-9403-4092-a709-0abf6920a91f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.7924 36.83 0)
+			(at 137.6824 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9045,7 +9026,7 @@
 			)
 		)
 	)
-	(global_label "Trigger Reset"
+	(global_label "TriggerReset"
 		(shape input)
 		(at 248.92 74.93 0)
 		(fields_autoplaced yes)
@@ -9057,7 +9038,7 @@
 		)
 		(uuid "d3340176-53e1-4073-8011-9ba2efce0a5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 264.6052 74.93 0)
+			(at 263.6376 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9240,7 +9221,7 @@
 	)
 	(global_label "SPI1 RX"
 		(shape input)
-		(at 135.89 44.45 180)
+		(at 144.78 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9250,7 +9231,7 @@
 		)
 		(uuid "fe63f502-174e-4456-8289-7278c9bda43a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.1639 44.45 0)
+			(at 134.0539 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9896,7 +9877,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 179.07 52.07 0)
+		(at 194.31 29.21 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9906,7 +9887,7 @@
 		(dnp no)
 		(uuid "10fc483c-a568-4bff-b60f-bc25af957a34")
 		(property "Reference" "#PWR09"
-			(at 179.07 58.42 0)
+			(at 194.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9917,7 +9898,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 55.88 0)
+			(at 196.342 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9928,7 +9909,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 52.07 0)
+			(at 194.31 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9939,7 +9920,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 52.07 0)
+			(at 194.31 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +9931,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 52.07 0)
+			(at 194.31 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10367,6 +10348,84 @@
 			(project "muon_detector"
 				(path "/9c95585d-7d36-498b-8994-483f7ad0f12b"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21a62b72-4c72-4b21-8141-f496a3a26190")
+		(property "Reference" "#PWR037"
+			(at 194.31 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1fff3dc-61d8-4940-ae3b-5e1a2680a464")
+		)
+		(instances
+			(project "muon_detector"
+				(path "/9c95585d-7d36-498b-8994-483f7ad0f12b"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -11511,7 +11570,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "custom:BMP280"
 			(at 195.58 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15941,7 +16000,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 41.91 270)
+		(at 144.78 39.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15952,7 +16011,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9bd2a94-4334-44e6-bc4d-10866a03d391")
 		(property "Reference" "#PWR08"
-			(at 129.54 41.91 0)
+			(at 138.43 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15963,7 +16022,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 41.9099 90)
+			(at 140.97 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15974,7 +16033,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 41.91 0)
+			(at 144.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15985,7 +16044,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 41.91 0)
+			(at 144.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15996,7 +16055,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 41.91 0)
+			(at 144.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16411,6 +16470,206 @@
 			(project "muon_detector"
 				(path "/9c95585d-7d36-498b-8994-483f7ad0f12b"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TFP09-2-12B:TFP09-2-12B")
+		(at 144.78 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d485fbc8-5dbc-4bf6-b2d7-e0c112934ec8")
+		(property "Reference" "J2"
+			(at 167.64 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TFP09-2-12B"
+			(at 167.64 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "custom:MicroSD_Card_Holder_TFP09-2-12B"
+			(at 186.69 121.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://images.100y.com.tw/pdf_file/10-TFP09-2-12B.pdf"
+			(at 186.69 221.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Micro SD Card Connector"
+			(at 144.78 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "2"
+			(at 186.69 421.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "100y"
+			(at 186.69 521.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TFP09-2-12B"
+			(at 186.69 621.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 186.69 721.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 186.69 821.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 186.69 921.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 186.69 1021.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MP3"
+			(uuid "955d4358-f521-48b2-b73d-44cf1320d153")
+		)
+		(pin "MP2"
+			(uuid "c88e8d4f-94e0-432d-92fe-c78154f9275f")
+		)
+		(pin "4"
+			(uuid "211d1f2e-168c-4da9-bf22-ccd90d7c8cf6")
+		)
+		(pin "2"
+			(uuid "cbc98ef0-a93a-4d3a-99ce-c8d881c6fd4e")
+		)
+		(pin "MP1"
+			(uuid "558d994c-b072-4a49-8644-32eb1053f7d3")
+		)
+		(pin "3"
+			(uuid "80d23859-f462-4df6-93fe-f6d1244eaa64")
+		)
+		(pin "5"
+			(uuid "35b1a1e5-35a2-4190-b79a-ea69664f6548")
+		)
+		(pin "6"
+			(uuid "c6277e18-7f37-4a60-b7e6-efe1fd0d7b3c")
+		)
+		(pin "7"
+			(uuid "36cba56b-d76a-4324-a6ee-ad132536665d")
+		)
+		(pin "8"
+			(uuid "22fe3789-b773-4299-9bbf-571a5207e003")
+		)
+		(pin "CD1"
+			(uuid "3e414bd9-7d6e-483d-9605-10b823e2fa3c")
+		)
+		(pin "1"
+			(uuid "405e79e5-da00-4409-a961-8de3146730d7")
+		)
+		(pin "G1"
+			(uuid "b6edd9ae-e540-44ee-85e2-33be69a2398e")
+		)
+		(instances
+			(project "muon_detector"
+				(path "/9c95585d-7d36-498b-8994-483f7ad0f12b"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -16896,110 +17155,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Micro_SD_Card_Det1")
-		(at 158.75 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0c5b019-757d-4e45-bd05-a74200cf070c")
-		(property "Reference" "U8"
-			(at 158.75 56.388 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Micro_SD_Card_Det1"
-			(at 159.385 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3D-SF"
-			(at 210.82 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2110151630_XKB-Connectivity-XKTF-015-N_C381082.pdf"
-			(at 158.75 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Micro SD Card Socket with one card detection pin"
-			(at 158.75 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d958fe26-8b31-4ec6-886a-db1818238f67")
-		)
-		(pin "5"
-			(uuid "53854c90-09e6-4b41-8c2b-bad56810276f")
-		)
-		(pin "7"
-			(uuid "fa113ba8-3f14-4cbd-a70e-e9a261c2c957")
-		)
-		(pin "8"
-			(uuid "9b00a60c-e1ab-49f8-81d8-81be6320b888")
-		)
-		(pin "6"
-			(uuid "2ad55eea-ea26-44b2-9fcd-8d840c2d3854")
-		)
-		(pin "4"
-			(uuid "321ba20c-7ffc-4124-bd98-6b0e99d34f75")
-		)
-		(pin "9"
-			(uuid "000f2d01-e305-4093-9170-eb4f3239fc5b")
-		)
-		(pin "1"
-			(uuid "666f22aa-9c68-4b03-8344-d3b9069d9933")
-		)
-		(pin "3"
-			(uuid "f44efd4a-d1c2-492b-9715-f905a6adb49d")
-		)
-		(pin "SH"
-			(uuid "7153552c-5a0b-41bd-9e4b-c12c1f5be7f9")
-		)
-		(instances
-			(project "muon_detector"
-				(path "/9c95585d-7d36-498b-8994-483f7ad0f12b"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 156.21 186.69 270)
 		(unit 1)
@@ -17290,7 +17445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "custom:MPU-6050"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
